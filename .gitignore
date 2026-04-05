@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+.streamlit/
+# Depending on preference, data/ and model/ can either be ignored or pushed.
+# I will NOT ignore model/ so the app works out-of-the-box when pulled.
+# data/ is generated anyway.
+data/
